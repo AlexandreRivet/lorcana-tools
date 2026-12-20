@@ -110,8 +110,15 @@
       "startDate": "2026-12-13",
       "endDate": "2026-12-19",
       "label": "Dec 13 - 19, 2026",
-      "totalGames": 62252,
-      "updatedAt": "2026-12-19T06:32:41.668Z"
+      "totalGames": 67268,
+      "updatedAt": "2026-12-20T06:33:39.785Z"
+    },
+    {
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-26",
+      "label": "Dec 20 - 26, 2026",
+      "totalGames": 1687,
+      "updatedAt": "2026-12-20T06:33:41.424Z"
     }
   ]
 }
